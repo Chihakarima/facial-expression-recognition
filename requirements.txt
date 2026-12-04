@@ -1,0 +1,12 @@
+streamlit
+numpy
+pandas
+scikit-learn
+scikit-image
+opencv-python-headless
+dlib-bin
+Pillow
+joblib
+kagglehub
+torch
+transformers
